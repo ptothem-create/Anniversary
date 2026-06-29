@@ -1,0 +1,322 @@
+*{
+
+margin:0;
+padding:0;
+box-sizing:border-box;
+
+}
+
+body{
+
+    font-family:'Cormorant Garamond',serif;
+
+    background:linear-gradient(
+        135deg,
+        #fff6fb,
+        #ffe3ef,
+        #ffd2e5
+    );
+
+    min-height:100vh;
+
+    margin:0;
+
+    overflow-x:hidden;
+    overflow-y:auto;
+
+}
+
+.container{
+
+    max-width:700px;
+
+    width:90%;
+
+    margin:60px auto;
+
+    text-align:center;
+
+    background:white;
+
+    border-radius:30px;
+
+    padding:50px;
+
+    box-shadow:
+    0 20px 50px rgba(0,0,0,.12);
+
+}
+
+h1{
+
+font-family:'Parisienne',cursive;
+
+font-size:4rem;
+
+color:#ff5b97;
+
+margin-bottom:30px;
+
+}
+
+.gif-box{
+
+width:320px;
+
+height:280px;
+
+margin:auto;
+background:#ffffff;
+
+border-radius:25px;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+overflow:hidden;
+
+border:6px solid #e7a2bd;
+
+}
+
+.gif-box img{
+
+width:100%;
+
+height:100%;
+
+object-fit:cover;
+
+}
+
+.buttons{
+
+margin-top:40px;
+
+display:flex;
+
+justify-content:center;
+
+gap:25px;
+
+}
+
+button{
+
+border:none;
+
+cursor:pointer;
+
+border-radius:999px;
+
+padding:18px 45px;
+
+font-size:1.2rem;
+
+transition:.35s;
+
+}
+
+#yesBtn{
+
+background:#ff6fa5;
+
+color:white;
+
+}
+
+#noBtn{
+
+background:white;
+
+color:#ff5b97;
+
+border:3px solid #ff6fa5;
+
+}
+
+button:hover{
+
+transform:translateY(-4px);
+
+}
+
+
+
+.flower{
+
+    position:fixed;
+
+    top:-50px;
+
+    z-index:9999;
+
+    pointer-events:none;
+
+    animation-name:flowerFall;
+
+    animation-timing-function:linear;
+
+    animation-fill-mode:forwards;
+
+}
+
+@keyframes flowerFall{
+
+    0%{
+
+        transform:
+            translateY(-60px)
+            rotate(0deg);
+
+        opacity:1;
+
+    }
+
+    25%{
+
+        transform:
+            translateX(20px)
+            translateY(25vh)
+            rotate(90deg);
+
+    }
+
+    50%{
+
+        transform:
+            translateX(-20px)
+            translateY(50vh)
+            rotate(180deg);
+
+    }
+
+    75%{
+
+        transform:
+            translateX(25px)
+            translateY(75vh)
+            rotate(270deg);
+
+    }
+
+    100%{
+
+        transform:
+            translateX(-10px)
+            translateY(110vh)
+            rotate(360deg);
+
+        opacity:0;
+
+    }
+
+}
+
+/* ===============================
+   BIG YES BUTTON
+================================ */
+
+.ultimateYes{
+
+    animation: heartbeat 1s infinite;
+
+    font-size:2rem;
+
+    padding:22px 70px;
+
+}
+
+@keyframes heartbeat{
+
+    0%,100%{
+
+        transform:scale(2);
+
+        box-shadow:0 0 20px rgba(255,111,165,.4);
+
+    }
+
+    50%{
+
+        transform:scale(2.15);
+
+        box-shadow:0 0 40px rgba(255,111,165,.9);
+
+    }
+
+}
+
+.buttons{
+
+    position:relative;
+
+    width:420px;
+
+    height:120px;
+
+    margin:40px auto 0;
+
+}
+
+#yesBtn,
+#noBtn{
+
+    position:absolute;
+
+    transition:
+    transform .35s,
+    left .35s,
+    top .35s,
+    opacity .35s;
+
+}
+
+#yesBtn{
+
+    left:60px;
+
+}
+
+#noBtn{
+
+    right:60px;
+
+}
+
+/* Back button */
+
+.back-button{
+
+    display:none;
+
+    margin: 10px;
+
+    width: fit-content;
+
+    text-decoration:none;
+
+    background:#ff6fa5;
+
+    color:white;
+
+    padding:18px 40px;
+
+    border-radius:999px;
+
+    font-size:1.2rem;
+
+    box-shadow:0 12px 25px rgba(255,111,165,.3);
+
+    transition:.3s;
+
+}
+
+.back-button:hover{
+
+    transform:translateY(-5px);
+
+}
